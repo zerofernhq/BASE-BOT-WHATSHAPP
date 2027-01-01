@@ -1,0 +1,36 @@
+{
+    "name": "@zerofernhq/whatsapp-bot",
+    "version": "1.0.0",
+    "description": "Zerofern WhatsApp Bot — a multi-device Node.js starter for WhatsApp group moderation and administration with Baileys.",
+    "main": "index.js",
+    "scripts": {
+        "start": "node index.js",
+        "test": "node --test",
+        "check": "node --check index.js && node --check case.js && node --check config.js && node --check lib/safe-calculator.js && node --check lib/command-prefix.js"
+    },
+    "engines": {
+        "node": ">=20"
+    },
+    "author": "Zerofern (https://zerofern.com)",
+    "license": "Apache-2.0",
+    "dependencies": {
+        "@hapi/boom": "^9.1.3",
+        "@whiskeysockets/baileys": "6.7.24",
+        "chalk": "^4.1.2",
+        "moment-timezone": "^0.5.48",
+        "node-cache": "^5.1.2",
+        "pino": "^7.11.0",
+        "qrcode-terminal": "0.12.0"
+    },
+    "homepage": "https://zerofern.com",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/zerofernhq/whatsapp-bot.git"
+    },
+    "keywords": [
+        "zerofern",
+        "whatsapp-bot",
+        "baileys",
+        "group-moderation"
+    ]
+}
